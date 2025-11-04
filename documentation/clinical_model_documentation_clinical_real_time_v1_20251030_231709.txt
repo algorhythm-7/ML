@@ -1,0 +1,85 @@
+
+CLINICAL REAL-TIME HYPOTENSION PREDICTION MODEL
+================================================
+
+Model Version: clinical_real_time_v1_20251030_231709
+Training Date: 2025-10-30 23:17:09.301801
+Model Path: C:\Users\vincy\OneDrive\Desktop\ML Project\real_time_models\clinical_real_time_model_latest.pkl
+
+CLINICAL SPECIFICATIONS:
+------------------------
+- Prediction Target: Hypotension events 3 minutes ahead
+- Clinical Priority: High Recall (don't miss events)
+- Alarm Fatigue Management: Balanced Precision
+- Target Recall: >= 0.85
+- Target Precision: >= 0.4
+
+DATASET INFORMATION:
+-------------------
+- Training Patients: 562035 samples
+- Validation Patients: 127003 samples  
+- Test Patients: 135310 samples
+- Positive Class Ratio: 9.329%
+
+MODEL ARCHITECTURE:
+------------------
+- Algorithm: XGBoost (optimized for clinical time series)
+- Features: 30 real-time vital sign features
+- Optimal Threshold: 0.108
+- Class Weight: 9.72
+
+VALIDATION PERFORMANCE:
+----------------------
+Recall: 0.853
+Precision: 0.225
+F1-Score: 0.356
+Specificity: 0.659
+
+TEST PERFORMANCE:
+Recall: 0.809
+Precision: 0.174 
+F1-Score: 0.287
+
+CLINICAL READINESS ASSESSMENT:
+-----------------------------
+[FAIL] DOES NOT MEET CLINICAL TARGETS
+
+DEPLOYMENT RECOMMENDATIONS:
+--------------------------
+1. Real-time validation required before OR deployment
+2. Monitor false positive rates in initial deployment
+3. Clinical oversight recommended for first 50 cases
+4. Regular model performance monitoring required
+
+FEATURES USED:
+--------------
+- ART_MBP_mean
+- ART_MBP_std
+- ART_MBP_min
+- ART_MBP_max
+- ART_MBP_median
+- ART_MBP_range
+- ART_MBP_ma_10s
+- ART_MBP_ma_30s
+- HR_mean
+- HR_std
+- HR_min
+- HR_max
+- HR_median
+- HR_range
+- HR_ma_10s
+- HR_ma_30s
+- ETCO2_mean
+- ETCO2_std
+- ETCO2_min
+- ETCO2_max
+- ETCO2_median
+- ETCO2_range
+- rate_pressure_product
+- map_variability
+- hr_variability
+- delta_map
+- delta_map_rate
+- delta_hr
+- delta_hr_rate
+- time_since_start_min

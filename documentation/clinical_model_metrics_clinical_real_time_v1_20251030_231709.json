@@ -1,0 +1,29 @@
+{
+  "validation_performance": {
+    "recall": 0.8525854248563652,
+    "precision": 0.22498404085541016,
+    "f1": 0.3560199507544668,
+    "specificity": 0.6585365853658537,
+    "npv": 0.9746341463414634,
+    "confusion_matrix": [
+      11278,
+      38850,
+      1950,
+      74925
+    ]
+  },
+  "test_performance": {
+    "recall": 0.8092022613065326,
+    "precision": 0.17437060097455334,
+    "f1": 0.2869153674832962,
+    "specificity": 0.6018894708502619,
+    "npv": 0.968112747027793,
+    "confusion_matrix": [
+      10306,
+      48798,
+      2430,
+      73776
+    ]
+  },
+  "clinical_targets_met": false
+}

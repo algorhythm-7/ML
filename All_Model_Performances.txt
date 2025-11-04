@@ -1,0 +1,79 @@
+HYPOTENSION PREDICTION - ALL MODEL PERFORMANCES
+======================================================================
+
+Evaluation Date: 2025-10-30 18:31:16.189193
+Clinical Requirements: Recall >= 0.85, Precision >= 0.40, AUC >= 0.85
+Classification Guide:
+  EXCELLENT: Recall >= 0.85, Precision >= 0.60, AUC >= 0.90
+  GOOD: Recall >= 0.85, Precision >= 0.40
+  SAFE BUT NOISY: Recall >= 0.85, Precision < 0.40
+  NEEDS IMPROVEMENT: Recall 0.80-0.85
+  POOR: Recall < 0.80
+
+MODEL PERFORMANCE SUMMARY:
+----------------------------------------------------------------------
+
+xgboost_clinical_latest
+   Approach: clinical_v2_20251026_193723
+   Recall:    0.938
+   Precision: 0.209
+   F1-score:  0.342
+   AUC:       0.903
+   Specificity: 0.596
+   Threshold: 0.010
+   False Alarms: 49669
+   Missed Events: 863
+   CLASSIFICATION: SAFE BUT NOISY
+   CLINICALLY SAFE
+
+xgboost_clinical_v2_20251026_193723
+   Approach: clinical_v2_20251026_193723
+   Recall:    0.938
+   Precision: 0.209
+   F1-score:  0.342
+   AUC:       0.903
+   Specificity: 0.596
+   Threshold: 0.010
+   False Alarms: 49669
+   Missed Events: 863
+   CLASSIFICATION: SAFE BUT NOISY
+   CLINICALLY SAFE
+
+xgboost_final_optimal_20251030_174540
+   Approach: Combined: Tuned hyperparameters + optimal weight + threshold tuning
+   Recall:    0.807
+   Precision: 0.365
+   F1-score:  0.503
+   AUC:       0.906
+   Specificity: 0.841
+   Threshold: 0.148
+   False Alarms: 19570
+   Missed Events: 2698
+   CLASSIFICATION: NEEDS IMPROVEMENT
+   NOT SAFE
+
+xgboost_final_optimal_latest
+   Approach: Combined: Tuned hyperparameters + optimal weight + threshold tuning
+   Recall:    0.807
+   Precision: 0.365
+   F1-score:  0.503
+   AUC:       0.906
+   Specificity: 0.841
+   Threshold: 0.148
+   False Alarms: 19570
+   Missed Events: 2698
+   CLASSIFICATION: NEEDS IMPROVEMENT
+   NOT SAFE
+
+xgboost_best_balanced_latest
+   Approach: best_balanced_20251030_162527
+   Recall:    0.661
+   Precision: 0.557
+   F1-score:  0.604
+   AUC:       0.910
+   Specificity: 0.940
+   Threshold: 0.632
+   False Alarms: 7335
+   Missed Events: 4740
+   CLASSIFICATION: POOR
+   NOT SAFE

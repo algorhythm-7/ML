@@ -1,0 +1,68 @@
+
+TRUE OUT-OF-SAMPLE VALIDATION REPORT
+====================================
+
+CRITICAL: This report shows performance on COMPLETELY NEW patients
+The model has NEVER seen these patients during training
+
+VALIDATION METHOD:
+-----------------
+- Used existing processed data from: C:\Users\vincy\OneDrive\Desktop\ML Project\processed
+- Used existing labels from: C:\Users\vincy\OneDrive\Desktop\ML Project\processed  
+- Same preprocessing pipeline as training
+- Same feature engineering as training
+- Same temporal alignment as training
+
+Model: clinical_real_time_v1_20251030_231709
+Validation Date: 2025-10-31 00:39:57.314362
+New Patients Tested: 15
+
+CLINICAL TARGETS:
+----------------
+Target Recall: >= 0.85 (Safety - don't miss events)
+Target Precision: >= 0.40 (Limit false alarms)  
+Minimum F1: >= 0.55 (Overall performance)
+
+TRUE PERFORMANCE ON NEW PATIENTS:
+--------------------------------
+Average Recall: 1.000 ± 0.000
+Average Precision: 0.117 ± 0.132
+Average F1-Score: 0.190 ± 0.172
+
+Total Predictions: 13588
+Total True Alerts: 1421
+Total False Alerts: 12161
+Total Missed Events: 0
+
+PATIENT-WISE PERFORMANCE:
+------------------------
+Patient 4: Recall=1.000, Precision=0.097, F1=0.176
+Patient 79: Recall=1.000, Precision=0.079, F1=0.147
+Patient 113: Recall=1.000, Precision=0.043, F1=0.083
+Patient 114: Recall=1.000, Precision=0.087, F1=0.160
+Patient 202: Recall=1.000, Precision=0.009, F1=0.017
+Patient 266: Recall=1.000, Precision=0.030, F1=0.059
+Patient 283: Recall=1.000, Precision=0.015, F1=0.029
+Patient 318: Recall=1.000, Precision=0.148, F1=0.258
+Patient 321: Recall=1.000, Precision=0.135, F1=0.239
+Patient 441: Recall=1.000, Precision=0.545, F1=0.705
+Patient 468: Recall=1.000, Precision=0.081, F1=0.150
+Patient 550: Recall=1.000, Precision=0.125, F1=0.222
+Patient 562: Recall=1.000, Precision=0.019, F1=0.038
+Patient 568: Recall=1.000, Precision=0.118, F1=0.212
+Patient 629: Recall=1.000, Precision=0.219, F1=0.360
+
+CLINICAL RECOMMENDATION:
+-----------------------
+[FAIL] MODEL FAILS TO GENERALIZE - DO NOT DEPLOY
+
+VALIDATION CONFIDENCE: HIGH
+- Used existing processed data pipeline
+- Completely new patients never seen by model
+- Same preprocessing and feature engineering as training
+
+NEXT STEPS:
+----------
+1. [FAIL] Retrain model - performance drops on new patients
+2. Monitor with additional new patients
+3. Document validation results for regulatory approval
